@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian-matte: #121212;
+  --color-titanium-grey: #A5A9B4;
+  --color-graphite: #2C2C2C;
+  --color-phosphor-cyan: #00F5FF;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-obsidian-matte);
+    color: #ffffff;
+    font-family: var(--font-sans);
+  }
+}
